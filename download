@@ -1,0 +1,15 @@
+# Keep all clinical data and generated outputs out of version control.
+private_inputs/
+private_outputs/
+demo_outputs/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.parquet
+*.pkl
+*.log
+.env
+.env.*
+__pycache__/
+.venv/
